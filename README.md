@@ -37,6 +37,10 @@ URLs:
 <br />
 [https://BookOfDanielTheProphet.com]
 <br />
+[https://AstroChronos.com]
+<br />
 [https://Daniel924-27.com]
+<br />
+[https://QuestionOfJesus.com]
 <br />
 [https://DanielAzaryah.com]
