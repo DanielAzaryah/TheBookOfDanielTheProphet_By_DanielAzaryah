@@ -16,6 +16,10 @@ The Book of Daniel the Prophet (PREPRINT 2026) - contains:
 <br />
 7.) Supplementary Data Files (CSVs)
 <br />
+8.) The Book of Daniel Unsealed (Excerpt from the Book)
+<br />
+9.) The Question of Jesus: Crucifixion or Cruci-Fiction (Excerpt from the Book)
+<br />
 <br />
 Algorithms for Calendrical Calculations (Hebrew, Gregorian, Julian, Egyptian) provided by:
 <br />
